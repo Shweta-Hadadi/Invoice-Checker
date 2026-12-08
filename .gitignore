@@ -1,0 +1,4 @@
+Backend/.env
+Backend/venv/
+Backend/invoices.db
+__pycache__/

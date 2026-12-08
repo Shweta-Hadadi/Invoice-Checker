@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Invoice Checker</title>
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="brand">
+      <div class="logo">🧾</div>
+      <div>
+        <h1>Invoice Checker</h1>
+        <p>Upload an invoice. We read it, check the maths, and tell you if it is safe to approve.</p>
+      </div>
+    </div>
+    <div class="chips">
+      <span class="chip">🤖 AI reads the invoice</span>
+      <span class="chip">🧮 Code checks the maths</span>
+      <span class="chip">🛡️ Duplicate guard</span>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="upload">
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".pdf,.png,.jpg,.jpeg,.webp" hidden>
+      <strong>Choose an invoice</strong>
+      <span>PDF, PNG, JPG or WEBP, up to 10 MB. You can also drop it here.</span>
+    </label>
+    <p id="loading" hidden>Reading your invoice...</p>
+    <p id="error" class="msg bad" hidden></p>
+  </section>
+
+  <section id="result" hidden>
+    <div id="banner"></div>
+    <ul id="issues"></ul>
+    <h2>Extracted details</h2>
+    <p class="hint">Fix anything that looks wrong. Fields with problems are highlighted.</p>
+    <div id="fields" class="grid"></div>
+    <h2>Line items</h2>
+    <div class="scroll"><table id="items"></table></div>
+    <div class="actions">
+      <button id="approve">Approve invoice</button>
+      <button id="force" class="danger" hidden>Approve anyway, I have checked it</button>
+      <button id="cancel" class="ghost">Start over</button>
+    </div>
+    <p id="saved" class="msg good" hidden></p>
+  </section>
+
+  <section>
+    <h2>Approved invoices</h2>
+    <div class="scroll"><table id="history"></table></div>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
