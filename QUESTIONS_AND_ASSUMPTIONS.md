@@ -16,7 +16,7 @@
 ## Question I actually sent to SmartDocs
 > "If a clerk overrides a duplicate warning, should the system record who did it and why? And should duplicates be matched per vendor only, or across all vendors?"
 
-Their reply: **[paste their reply here, or write "No reply yet"]**
+Their reply: **["No reply yet"]**
 
 ## Other assumptions
 - Dates are read as YYYY-MM-DD. Invoice dates in the future are flagged yellow.
